@@ -40,9 +40,6 @@ addSetlist(
 
 
 
-
-
-
 addSetlist(
   "センラ",
   "2025",
