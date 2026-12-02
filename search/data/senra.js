@@ -196,8 +196,9 @@ addSetlist(
 ["Make a pass", "", "メイクアパス"],
 ]);
 
+
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2016",
   "浦島坂田船 SUMMER TOUR 2016 -CRUISE LIVE-", [
 ["色恋","センラ","イロコイ"], // 2公演
@@ -206,7 +207,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2017",
   "浦島坂田船 SPRING TOUR 2017 -春の宴-", [
 ["ダチュラと林檎","センラ・東京昼の部のみ","ダチュラトリンゴ"],
@@ -216,7 +217,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2017",
   "浦島坂田船 SUMMER TOUR 2017 Beyond The Compass -BAND Edition-", [
 ["slumber number","センラ・日替わり","スランバーナンバー"], // 4公演
@@ -224,28 +225,28 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2017",
   "浦島坂田船 SUMMER TOUR 2017 Beyond The Compass -DJ Edition-", [
 ["slumber number","センラ","スランバーナンバー"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2017",
   "浦島坂田船 SUMMER TOUR 2017 ～THE FINAL～", [
 ["slumber number","センラ","スランバーナンバー"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2017",
   "Happy Halloweeeen 浦島坂田幽霊船 ～コスプレしてLOVE（恋）♥～", [
 ["フィクサー","センラ","フィクサー"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2018",
   "浦島坂田船 Spring Tour 2018 ～桜吹雪で乱de舞！～", [
 ["ターミナル","センラ・日替わり","ターミナル"],
@@ -253,28 +254,28 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2018",
   "SUMMER TOUR 2018～俺SUMMERと、宇CHU♡旅行♡～ DJ Edition", [
 ["Make a pass","センラ","メイクアパス"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2018",
   "浦島坂田船 SUMMER TOUR 2018 ～THE FINAL～", [
 ["Make a pass","センラ","メイクアパス"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2018",
   "Happy Halloweeeen 浦島坂田幽霊船 ～吸魂（求婚）パーティ！？ちょっと魔って♥もしかして僕にヨーカイ？～", [
 ["スパイラル","センラ","スパイラル"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2019",
   "浦島坂田船 Spring Tour 2019 -斬（ZAN）-", [
 ["スパイラル","センラ・日替わり","スパイラル"],
@@ -282,42 +283,42 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2019",
   "浦島坂田船 SUMMER TOUR 2019 -浦島theカジノ船　俺たち愛＄、今夜お前とBETイン-", [
 ["Freja","センラ","フレイヤ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2019",
   "Happy Halloweeeen 浦島坂田幽霊船　～ようこそ令和元年 やっぱり霊はあかんねん憑依Go!～", [
 ["コールボーイ","センラ","コールボーイ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2020",
   "浦島坂田船 Spring Tour 2020 ―花（HANA）―", [
 ["give you up","センラ","ギブユーアップ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2020",
   "浦島坂田船！Live&Live～RAINBOW～", [
 ["Sweet Magic","センラ","スイートマジック"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2020",
   "浦島坂田船！Live&Live～CREW'S BEST～", [
 ["色恋","センラ","イロコイ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2021",
   "浦島坂田船 Spring Tour 2021 花（HANA）〜桜花再凛〜", [
 ["脳内シェイカー","センラ・オンラインライブ","ノウナイシェイカー"],
@@ -325,70 +326,70 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2021",
   "浦島坂田船 SUMMER TOUR 2021 ～甘い∞(はち)密のような♡(恋)をしない？キミの放課後はボクのモノ♡無限大の♡(LOVE)STARTぉ☆～", [
 ["Sugary","センラ","シュガリー"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2021",
   "Happy Halloweeeen 浦島坂田幽霊船　～本気か！MAGIC！マジカルミラクル！きゅるるるるん☆彡　お菓子くなっちゃう♡もうっ//♡　やメテオー！CHU♡ﾄﾞｰﾝ！～", [
 ["爆笑","センラ","バクショウ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2022",
   "浦島坂田船 Spring Tour 2022 ～令和浪漫～", [
 ["パンペルデュ","センラ","パンペルデュ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2022",
   "浦島坂田船 SUMMER TOUR 2022 Toni9ht", [
 ["DREAM BABY","センラ","ドリームベイビー"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2022",
   "Happy Halloweeeen 浦島坂田幽霊船 Ψ悪魔執事Ψ あなたが飽くまで仕えます♡ワタクシかなり使えます♡ちゃんとしni9htお仕置きデビか～？？？？", [
 ["ファムファタル","センラ","ファムファタル"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2023",
   "10th Anniversary 浦島坂田船SPECIAL TAG LIVE2023 〜Shima×Senra Ride The Night〜", [
 ["notebook love","センラ","ノートブックラブ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2023",
   "浦島坂田船 10th Anniversary 〜Memorial Live〜", [
 ["脳内シェイカー","センラ","ノウナイシェイカー"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2023",
   "浦島坂田船 SUMMER TOUR 2023 Plusss", [
 ["I think","センラ","アイシンク"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2023",
   "Happy Halloweeeen 浦島坂田幽霊船　～キャッ！とめられないの!?いたずらしニャイで♡でもご主人タマがすこすこすこてぃっしゅHOLD♡～", [
 ["NIGHT SCREAMER","センラ","ナイトスクリーマー"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2024",
   "USSS SOLO FESTIVAL 2024 -ソロフェス-", [
 ["Freja","センラ","フレイヤ"],
@@ -406,7 +407,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2024",
   "浦島坂田船 Spring Tour 2024 -四春祭-", [
 ["さよならメモリーズ","センラ・日替わり","サヨナラメモリーズ"],
@@ -414,21 +415,21 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2024",
   "浦島坂田船 SUMMER TOUR 2024 Weddiing", [
 ["FlashBack","センラ","フラッシュバック"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2024",
   "Happy Halloweeeen 浦島坂田幽霊船 さぁ手をとってshall we dance? 舞踏会はもう明日！？まだはえーよ！マスカレード！ぬっはー！仮面の下はｶﾒｪﾝｸﾞｽｩﾝ ｽｩﾝ…ｽｩﾝ…ｽｩﾝ…", [
 ["スペシャルパフェ","センラ","スペシャルパフェ"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2025",
   "浦島坂田船～歌ってみた祭り！～", [
 ["エンヴィーキャットウォーク","センラ・日替わり","エンヴィーキャットウォーク"],
@@ -438,7 +439,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2025",
   "浦島坂田船 Spring TOUR 2025 月", [
 ["Pudding","センラ・日替わり","プディング"],
@@ -448,14 +449,14 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2025",
   "浦島坂田船 SUMMER TOUR 2025 WARN12G", [
 ["Secret KISS","センラ","シークレットキス"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2025",
   "Happy Halloweeeen 浦島坂田幽霊船 ～え！？くぅｯｯ///そっ♡(腰に手をぽふっ)shh...STRONG...俺の弾丸をﾊﾞｷｭうーﾝ♡ﾎｯ､もう地獄はサッタンDEATHね～", [
 ["秘密リミッター","センラ・日替わり","ヒミツリミッター"],
@@ -463,7 +464,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2026",
   "浦島坂田船 Spring Tour 2026 ～夜叉～", [
 ["アリアドネ","センラ・日替わり","アリアドネ"],
@@ -471,14 +472,14 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2026",
   "浦島坂田船 SUMMER TOUR 2026 TA13OO", [
 ["Tokyo Highway Driving", "センラ", "トーキョーハイウェイドライビング"],
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "センラ",
   "2026",
   "Happy Halloweeeen 浦島坂田幽霊船 ～ぼくたち魔法少年うしさせいんと☆みるきぃず 超特大しゅうぱぁまっくすだいだいだいしゅきぱわぁ chuuuuuuuuuu…にゅ？い、いかん！魔力が足りぬ！ 「えむピくれぴ♡んぅう満ちち☆彡」～", [
 ["Pink","センラ・日替わり","ピンク"],
