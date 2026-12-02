@@ -89,7 +89,20 @@ function renderYearTabs() {
     return;
   }
 
-  yearTabs.innerHTML = "";
+   yearTabs.innerHTML = "";
+
+  // 浦島坂田船以外は年代タブを非表示にする
+  yearTabs.style.display =
+    currentLiveArtist === "浦島坂田船"
+      ? ""
+      : "none";
+
+  // 浦島坂田船以外は全年代の公演を表示する
+  if (currentLiveArtist !== "浦島坂田船") {
+    currentLiveYear = "";
+    renderLiveTitles();
+    return;
+  }
 
   const artistData = window.liveData.filter(
     live =>
@@ -173,20 +186,51 @@ function renderLiveTitles() {
 
   container.innerHTML = "";
 
+   const isUSSS =
+    currentLiveArtist === "浦島坂田船";
+
   const selectedLives = window.liveData.filter(
     live =>
       live.artist === currentLiveArtist &&
-      String(live.year) === currentLiveYear
+      (!isUSSS ||
+        String(live.year) === currentLiveYear)
   );
 
+  // 浦島坂田船以外は年の古い順に並べる
+  if (!isUSSS) {
+    selectedLives.sort(
+      (a, b) => Number(a.year) - Number(b.year)
+    );
+  }
+
   if (selectedLives.length === 0) {
-    container.innerHTML =
-      "<p>この年のセトリは登録されていません。</p>";
+    container.innerHTML = isUSSS
+      ? "<p>この年のセトリは登録されていません。</p>"
+      : "<p>登録されているセトリはありません。</p>";
 
     return;
   }
 
+   let previousYear = "";
+
   selectedLives.forEach(live => {
+
+    // 浦島坂田船以外は年が変わるごとに見出しを追加
+    if (
+      !isUSSS &&
+      String(live.year) !== previousYear
+    ) {
+      const yearHeading =
+        document.createElement("h2");
+
+      yearHeading.className = "live-year-heading";
+      yearHeading.textContent = `[${live.year}]`;
+
+      container.appendChild(yearHeading);
+
+      previousYear = String(live.year);
+    }
+
     const liveBlock =
       document.createElement("section");
 
