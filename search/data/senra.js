@@ -2,6 +2,7 @@ addSetlist(
   "センラ",
   "2026",
   "SENRA LIVE TOUR 2026 Calea", [
+       /*完成*/
     ["Tokyo Highway Driving","センラ","トーキョーハイウェイドライビング"],
 ["slumber number","センラ","スランバーナンバー"],
 ["シニカルブルーは眠らない","センラ","シニカルブルーハネムラナイ"],
