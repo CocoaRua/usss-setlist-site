@@ -180,7 +180,7 @@ addSetlist(
 
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2016",
   "浦島坂田船 SUMMER TOUR 2016 -CRUISE LIVE-",
   [
@@ -189,7 +189,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2017",
   "浦島坂田船 SPRING TOUR 2017 -春の宴-",
   [
@@ -197,7 +197,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2017",
   "浦島坂田船 SUMMER TOUR 2017 Beyond The Compass -BAND Edition-",
   [
@@ -207,7 +207,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2017",
   "浦島坂田船 SUMMER TOUR 2017 Beyond The Compass -DJ Edition-",
   [
@@ -215,7 +215,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2017",
   "浦島坂田船 SUMMER TOUR 2017 ～THE FINAL～",
   [
@@ -223,7 +223,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2017",
   "Happy Halloweeeen 浦島坂田幽霊船 ～コスプレしてLOVE（恋）♥～",
   [
@@ -231,7 +231,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2018",
   "浦島坂田船 Spring Tour 2018 ～桜吹雪で乱de舞！～",
   [
@@ -240,7 +240,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2018",
   "SUMMER TOUR 2018～俺SUMMERと、宇CHU♡旅行♡～ DJ Edition",
   [
@@ -248,7 +248,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2018",
   "浦島坂田船 SUMMER TOUR 2018 ～THE FINAL～",
   [
@@ -256,7 +256,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2018",
   "Happy Halloweeeen 浦島坂田幽霊船 ～吸魂（求婚）パーティ！？ちょっと魔って♥もしかして僕にヨーカイ？～",
   [
@@ -264,7 +264,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2019",
   "浦島坂田船 Spring Tour 2019 -斬（ZAN）-",
   [
@@ -273,7 +273,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2019",
   "浦島坂田船 SUMMER TOUR 2019 -浦島theカジノ船　俺たち愛＄、今夜お前とBETイン-",
   [
@@ -281,7 +281,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2019",
   "Happy Halloweeeen 浦島坂田幽霊船　～ようこそ令和元年 やっぱり霊はあかんねん憑依Go!～",
   [
@@ -289,7 +289,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2020",
   "浦島坂田船 Spring Tour 2020 ―花（HANA）―",
   [
@@ -297,7 +297,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2020",
   "浦島坂田船！Live&Live～RAINBOW～",
   [
@@ -305,7 +305,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2020",
   "浦島坂田船！Live&Live～CREW'S BEST～",
   [
@@ -313,7 +313,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2021",
   "浦島坂田船 Spring Tour 2021 花（HANA）〜桜花再凛〜",
   [
@@ -322,7 +322,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2021",
   "浦島坂田船 SUMMER TOUR 2021 ～甘い∞(はち)密のような♡(恋)をしない？キミの放課後はボクのモノ♡無限大の♡(LOVE)STARTぉ☆～",
   [
@@ -330,7 +330,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2021",
   "Happy Halloweeeen 浦島坂田幽霊船　～本気か！MAGIC！マジカルミラクル！きゅるるるるん☆彡　お菓子くなっちゃう♡もうっ//♡　やメテオー！CHU♡ﾄﾞｰﾝ！～",
   [
@@ -338,7 +338,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2022",
   "浦島坂田船 Spring Tour 2022 ～令和浪漫～",
   [
@@ -346,7 +346,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2022",
   "浦島坂田船 SUMMER TOUR 2022 Toni9ht",
   [
@@ -354,7 +354,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2022",
   "Happy Halloweeeen 浦島坂田幽霊船 Ψ悪魔執事Ψ あなたが飽くまで仕えます♡ワタクシかなり使えます♡ちゃんとしni9htお仕置きデビか～？？？？",
   [
@@ -362,7 +362,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2023",
   "10th Anniversary 浦島坂田船 SPECIAL TAG LIVE2023 URASAKA KINGDOM Dark Side Fantasy",
   [
@@ -370,7 +370,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2023",
   "浦島坂田船 10th Anniversary 〜Memorial Live〜",
   [
@@ -378,7 +378,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2023",
   "浦島坂田船 SUMMER TOUR 2023 Plusss",
   [
@@ -386,7 +386,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2023",
   "Happy Halloweeeen 浦島坂田幽霊船　～キャッ！とめられないの!?いたずらしニャイで♡でもご主人タマがすこすこすこてぃっしゅHOLD♡～",
   [
@@ -394,7 +394,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2024",
   "USSS SOLO FESTIVAL 2024 -ソロフェス-",
   [
@@ -413,7 +413,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+  "うらたぬき",
   "2024",
   "浦島坂田船 Spring Tour 2024 -四春祭-",
   [
@@ -422,7 +422,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2024",
   "浦島坂田船 SUMMER TOUR 2024 Weddiing",
   [
@@ -430,7 +430,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2024",
   "Happy Halloweeeen 浦島坂田幽霊船 さぁ手をとってshall we dance? 舞踏会はもう明日！？まだはえーよ！マスカレード！ぬっはー！仮面の下はｶﾒｪﾝｸﾞｽｩﾝ ｽｩﾝ…ｽｩﾝ…ｽｩﾝ…",
   [
@@ -438,7 +438,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2025",
   "浦島坂田船～歌ってみた祭り！～",
   [
@@ -449,7 +449,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2025",
   "浦島坂田船 Spring TOUR 2025 月",
   [
@@ -459,7 +459,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2025",
   "浦島坂田船 SUMMER TOUR 2025 WARN12G",
   [
@@ -467,7 +467,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2025",
   "Happy Halloweeeen 浦島坂田幽霊船 ～え！？くぅｯｯ///そっ♡(腰に手をぽふっ)shh...STRONG...俺の弾丸をﾊﾞｷｭうーﾝ♡ﾎｯ､もう地獄はサッタンDEATHね～",
   [
@@ -476,7 +476,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2026",
   "浦島坂田船 Spring Tour 2026 ～夜叉～",
   [
@@ -485,7 +485,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2026",
   "浦島坂田船 SUMMER TOUR 2026 TA13OO",
   [
@@ -493,7 +493,7 @@ addSetlist(
 ]);
 
 addSetlist(
-  "浦島坂田船",
+   "うらたぬき",
   "2026",
   "Happy Halloweeeen 浦島坂田幽霊船 ～ぼくたち魔法少年うしさせいんと☆みるきぃず 超特大しゅうぱぁまっくすだいだいだいしゅきぱわぁ chuuuuuuuuuu…にゅ？い、いかん！魔力が足りぬ！ 「えむピくれぴ♡んぅう満ちち☆彡」～",
   [
