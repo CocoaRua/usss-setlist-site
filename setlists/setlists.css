@@ -573,3 +573,31 @@ body {
     padding: 12px 10px;
   }
 }
+
+/* =========================
+   年ごとの見出し
+========================= */
+
+.live-year-heading {
+  color: #4387ad;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 28px 0 12px;
+}
+
+.live-year-heading:first-child {
+  margin-top: 0;
+}
+
+
+/* 年の見出しのスマートフォン対応 */
+@media screen and (max-width: 600px) {
+  .live-year-heading {
+    font-size: 20px;
+    margin: 24px 0 10px;
+  }
+
+  .live-year-heading:first-child {
+    margin-top: 0;
+  }
+}
