@@ -463,22 +463,3 @@ addLiveTour(
 
 
 
-
-
-
-
-
-addLiveTour(
-  "あほの坂田。/となりの坂田。",
-  "2018",
-  "坂田 Second One Man Live ～Angel&Demons 来日!～",
-  [
-{
-  date: "1月7日",
-  place: "東京・Zepp Tokyo",
-  songs: [
-
-  ]
-    }
-  ]
-);
