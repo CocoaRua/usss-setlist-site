@@ -54,38 +54,57 @@ body {
    ホームのメニューカード
 ========================= */
 
+/* =========================
+   ホームメニュー
+========================= */
+
 .home-menu {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 30px 0;
 }
 
 .home-menu-card {
-  display: block;
-  min-height: 180px;
-  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
+  padding: 20px;
+  min-height: 0;
+
+  background: #e7f4fa;
   color: #4387ad;
+
+  border: none;
+  border-radius: 12px;
+
   text-decoration: none;
-
-  background: #edf8fd;
-  border: 2px solid #b8ddeb;
-  border-radius: 18px;
-
-  transition:
-    transform 0.2s,
-    box-shadow 0.2s;
+  transition: background 0.2s;
 }
 
 .home-menu-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 18px rgba(67, 135, 173, 0.2);
+  background: #dceff8;
 }
 
 .home-menu-card h2 {
-  margin-top: 0;
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
 }
 
+/* 説明文を非表示 */
+.home-menu-card p {
+  display: none;
+}
+
+/* 右側の矢印 */
+.home-menu-card::after {
+  content: "▶";
+  font-size: 14px;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
 ```css
 /* =========================
    NEWS
