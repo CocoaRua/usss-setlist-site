@@ -42,26 +42,24 @@ window.songCategories = {
      ハロウィン曲
   ========================= */
 
-  "ハロウィン": [
+   "ハロウィン": [
     "Mrs.Pumpkinの滑稽な夢",
     "グリムメイカー",
-   "ハロウ！ゴーストシップ",
+    "ハロウ！ゴーストシップ",
     "Happy Halloween",
     "HORRORISM",
-"Bad Monster",
-  "ハングリー・ゴースト",
+    "Bad Monster",
+    "ハングリー・ゴースト",
     "SPOOKY MAGICAL NIGHT",
-"ジャックオーランタン",
-"おーるでい・おーるにゃいと",
-"カモフラ",
-"アイシナヨ",
-"GENTLEMEN'S NIGHT",
-"KISS THE BULLET",
-"Exorcise",
-"今日から俺たちゴーストバスターズ",
-"しゅきらば♡ちゅきゅん",
-"PIRATES A GO GO",
+    "ジャックオーランタン",
+    "おーるでい・おーるにゃいと",
+    "カモフラ",
+    "アイシナヨ",
+    "GENTLEMEN'S NIGHT",
+    "KISS THE BULLET",
+    "Exorcise",
+    "今日から俺たちゴーストバスターズ",
+    "しゅきらば♡ちゅきゅん",
+    "PIRATES A GO GO"
   ],
-
-
 };
