@@ -205,7 +205,7 @@ function renderYearOptions() {
    メドレーにも対応
 ========================= */
 
-function extractSongs(songs) {
+function extractSongs(songs, usssOnly = false) {
   const result = [];
 
   if (!Array.isArray(songs)) {
@@ -221,14 +221,24 @@ function extractSongs(songs) {
       typeof song === "object" &&
       Array.isArray(song.songs)
     ) {
-      result.push(...extractSongs(song.songs));
+      result.push(...extractSongs(song.songs, usssOnly));
       return;
     }
 
-    // 通常の曲の場合
+    // 曲名の取得
     const name = Array.isArray(song)
       ? song[0]
       : song;
+
+    // アーティスト名の取得
+    const artist = Array.isArray(song)
+      ? String(song[1] || "").trim()
+      : "";
+
+    // ランキングの場合は浦島坂田船以外を除外
+    if (usssOnly && artist !== "浦島坂田船") {
+      return;
+    }
 
     if (
       typeof name === "string" &&
@@ -241,7 +251,6 @@ function extractSongs(songs) {
 
   return result;
 }
-
 
 /* =========================
    公演データの取得
