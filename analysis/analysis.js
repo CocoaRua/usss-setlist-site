@@ -526,7 +526,45 @@ function renderSeasonChart(stats) {
   });
 }
 
+/* =========================
+   季節曲の内訳一覧
+========================= */
 
+function renderSeasonSongList(stats) {
+
+  const container =
+    document.getElementById("season-song-list");
+
+  container.innerHTML = "";
+
+  const songs = [...stats.seasonSongCounts.entries()]
+    .sort((a, b) => b[1] - a[1]);
+
+  if (songs.length === 0) {
+    container.textContent =
+      "該当する季節曲はありません。";
+    return;
+  }
+
+  songs.forEach(([song, count]) => {
+
+    const item = document.createElement("div");
+
+    item.className = "season-song-item";
+
+    const name = document.createElement("span");
+    name.textContent = song;
+
+    const value = document.createElement("span");
+    value.textContent = `${count}回`;
+
+    item.appendChild(name);
+    item.appendChild(value);
+
+    container.appendChild(item);
+
+  });
+}
 
 /* =========================
    楽曲別歌唱率ランキング
