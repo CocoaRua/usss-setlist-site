@@ -1,1 +1,167 @@
-<h1>公演分析</h1>
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta name="robots" content="noindex">
+
+  <title>公演分析</title>
+
+  <link rel="stylesheet" href="analysis.css">
+
+  <!-- グラフ描画用ライブラリ -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <h1>公演分析</h1>
+
+    <nav class="global-menu">
+
+      <a href="../index.html">
+        ホーム
+      </a>
+
+      <a href="../search/search.html">
+        セトリ検索
+      </a>
+
+      <a href="../setlists/setlists.html">
+        セトリ一覧
+      </a>
+
+      <a href="analysis.html" class="active">
+        公演分析
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <main class="analysis-main">
+
+    <!-- ツアー選択タブ -->
+    <div class="tour-tabs">
+
+      <button
+        type="button"
+        class="tour-tab active"
+        data-tour="spring"
+      >
+        春ツアー
+      </button>
+
+      <button
+        type="button"
+        class="tour-tab"
+        data-tour="summer"
+      >
+        夏ツアー
+      </button>
+
+      <button
+        type="button"
+        class="tour-tab"
+        data-tour="halloween"
+      >
+        ハロウィン
+      </button>
+
+    </div>
+
+
+    <!-- 年の選択 -->
+    <section class="analysis-filter">
+
+      <label for="year-select">集計対象年：</label>
+
+      <select id="year-select">
+        <option value="all">全年</option>
+      </select>
+
+    </section>
+
+
+    <!-- 集計対象の公演数など -->
+    <section class="analysis-section">
+
+      <h2>集計概要</h2>
+
+      <div id="analysis-summary"></div>
+
+    </section>
+
+
+    <!-- 季節曲の割合 -->
+    <section class="analysis-section">
+
+      <h2 id="season-chart-title">
+        季節曲の割合
+      </h2>
+
+      <div class="pie-chart-container">
+        <canvas id="season-chart"></canvas>
+      </div>
+
+      <div id="season-song-list"></div>
+
+    </section>
+
+
+    <!-- 楽曲別歌唱率 -->
+    <section class="analysis-section">
+
+      <h2>楽曲別歌唱率ランキング</h2>
+
+      <div id="song-ranking"></div>
+
+    </section>
+
+
+    <!-- 年ごとの割合の変化 -->
+    <section class="analysis-section">
+
+      <h2>年ごとの季節曲の割合</h2>
+
+      <div class="line-chart-container">
+        <canvas id="year-chart"></canvas>
+      </div>
+
+    </section>
+
+
+    <!-- 集計対象公演 -->
+    <section class="analysis-section">
+
+      <h2>集計対象公演</h2>
+
+      <div id="target-lives"></div>
+
+    </section>
+
+  </main>
+
+
+  <!-- 公演データ登録用の処理 -->
+  <script src="analysis.js"></script>
+
+  <!-- 既存の公演データ -->
+  <script src="../setlists/data/live-usss.js"></script>
+
+  <!-- 楽曲の季節分類データ -->
+  <script src="songCategories.js"></script>
+
+</body>
+
+</html>
