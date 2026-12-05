@@ -117,8 +117,8 @@ function getTourType(liveTitle) {
     .toLowerCase();
 
   if (
-    title.includes("halloween") ||
-    title.includes("ハロウィン") ||
+    title.includes("Happy Halloweeeen") ||
+    title.includes("浦島坂田幽霊船") ||
     title.includes("ハロパ")
   ) {
     return "halloween";
