@@ -514,56 +514,6 @@ function renderSeasonChart(stats) {
 }
 
 
-/* =========================
-   季節曲の一覧
-========================= */
-
-function renderSeasonSongList(stats) {
-
-  const container =
-    document.getElementById("season-song-list");
-
-  container.innerHTML = "";
-
-  const songs = [...stats.seasonSongCounts.entries()]
-    .sort((a, b) => b[1] - a[1]);
-
-  const heading = document.createElement("h3");
-
-  heading.textContent =
-    `${tourSettings[currentTour].category}曲の内訳`;
-
-  container.appendChild(heading);
-
-  if (songs.length === 0) {
-    const message = document.createElement("p");
-
-    message.textContent =
-      "該当する季節曲はありません。";
-
-    container.appendChild(message);
-    return;
-  }
-
-  songs.forEach(([song, count]) => {
-
-    const row = document.createElement("div");
-
-    row.className = "season-song-row";
-
-    const name = document.createElement("span");
-    name.textContent = song;
-
-    const value = document.createElement("span");
-    value.textContent = `${count}回`;
-
-    row.appendChild(name);
-    row.appendChild(value);
-
-    container.appendChild(row);
-  });
-}
-
 
 /* =========================
    楽曲別歌唱率ランキング
@@ -583,8 +533,9 @@ function renderSongRanking(stats) {
     return;
   }
 
-  const ranking = [...stats.songCounts.entries()]
-    .sort((a, b) => b[1] - a[1]);
+ const ranking = [...stats.songCounts.entries()]
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 30);
 
   let rank = 0;
   let previousCount = -1;
