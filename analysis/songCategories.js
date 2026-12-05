@@ -5,28 +5,28 @@ window.songCategories = {
   ========================= */
 
   "春": [
-    "アワ・ダンサー"
-    "グッド・バイ"
+    "アワ・ダンサー",
+    "グッド・バイ",
     "花鳥風月",
     "百花繚乱",
-    "そらに、ひらり"
-    "千本桜"
-    "合戦"
-"誠 -Live for Justice-"
+    "そらに、ひらり",
+    "千本桜",
+    "合戦",
+"誠 -Live for Justice-",
     "花や、花",
     "花魁俺嵐コンフュージョン",
   "返り咲",
-  " 完全燃焼～春祭り～"
-"燦然賛歌"
-"貴方と云ふ花"
-  "ミダリニハルイロ"
-"絶景"
-"SAKURA FUBUKI"
-     "祭唄"
-"月華"
+  " 完全燃焼～春祭り～",
+"燦然賛歌",
+"貴方と云ふ花",
+  "ミダリニハルイロ",
+"絶景",
+"SAKURA FUBUKI",
+     "祭唄",
+"月華",
     "輪々春廻",
-    "薄紅"
-    "宵"
+    "薄紅",
+    "宵",
   ],
 
 
@@ -43,24 +43,24 @@ window.songCategories = {
   ========================= */
 
   "ハロウィン": [
-    "Mrs.Pumpkinの滑稽な夢"
-    "グリムメイカー"
+    "Mrs.Pumpkinの滑稽な夢",
+    "グリムメイカー",
    "ハロウ！ゴーストシップ",
-    "Happy Halloween"
-    "HORRORISM"
-"Bad Monster"  
-  "ハングリー・ゴースト"
-    "SPOOKY MAGICAL NIGHT"
-"ジャックオーランタン"
-"おーるでい・おーるにゃいと"
-"カモフラ"
-"アイシナヨ"
-"GENTLEMEN'S NIGHT"
-"KISS THE BULLET"
-"Exorcise"
-"今日から俺たちゴーストバスターズ"
-"しゅきらば♡ちゅきゅん"
-"PIRATES A GO GO"
+    "Happy Halloween",
+    "HORRORISM",
+"Bad Monster",
+  "ハングリー・ゴースト",
+    "SPOOKY MAGICAL NIGHT",
+"ジャックオーランタン",
+"おーるでい・おーるにゃいと",
+"カモフラ",
+"アイシナヨ",
+"GENTLEMEN'S NIGHT",
+"KISS THE BULLET",
+"Exorcise",
+"今日から俺たちゴーストバスターズ",
+"しゅきらば♡ちゅきゅん",
+"PIRATES A GO GO",
   ],
 
 
