@@ -313,30 +313,46 @@ function calculateStatistics(performances) {
 
   let totalSongs = 0;
   let seasonSongs = 0;
+  let otherGroupSongs = 0;
+  let soloUnitSongs = 0;
 
   const songCounts = new Map();
   const seasonSongCounts = new Map();
 
   validPerformances.forEach(performance => {
 
+    // 全アーティストの延べ歌唱曲数
     totalSongs += performance.songs.length;
 
-    performance.songs.forEach(song => {
+    // ソロ・ユニット曲の曲数
+    soloUnitSongs +=
+      performance.songs.length -
+      performance.rankingSongs.length;
+
+    // 浦島坂田船の曲を分類
+    performance.rankingSongs.forEach(song => {
 
       if (isSeasonSong(song)) {
+
         seasonSongs++;
 
         seasonSongCounts.set(
           song,
           (seasonSongCounts.get(song) || 0) + 1
         );
+
+      } else {
+
+        otherGroupSongs++;
+
       }
 
     });
 
-   // 浦島坂田船のみ・同じ公演内での重複を除外
-const uniqueSongs = new Set(performance.rankingSongs);
-     
+    // ランキングは浦島坂田船のみ
+    const uniqueSongs =
+      new Set(performance.rankingSongs);
+
     uniqueSongs.forEach(song => {
 
       songCounts.set(
@@ -360,6 +376,10 @@ const uniqueSongs = new Set(performance.rankingSongs);
 
     seasonSongs,
 
+    otherGroupSongs,
+
+    soloUnitSongs,
+
     otherSongs: totalSongs - seasonSongs,
 
     seasonRate: totalSongs > 0
@@ -371,8 +391,6 @@ const uniqueSongs = new Set(performance.rankingSongs);
     seasonSongCounts
   };
 }
-
-
 /* =========================
    分析結果を表示
 ========================= */
@@ -449,6 +467,10 @@ function renderSummary(tours, stats) {
    季節曲の円グラフ
 ========================= */
 
+/* =========================
+   季節曲の円グラフ
+========================= */
+
 function renderSeasonChart(stats) {
 
   const setting = tourSettings[currentTour];
@@ -457,7 +479,7 @@ function renderSeasonChart(stats) {
     document.getElementById("season-chart-title");
 
   title.textContent =
-    `${setting.name}における${setting.category}曲の割合`;
+    `${setting.name}における楽曲の割合`;
 
   const canvas =
     document.getElementById("season-chart");
@@ -477,39 +499,79 @@ function renderSeasonChart(stats) {
 
     type: "pie",
 
+    plugins: [ChartDataLabels],
+
     data: {
+
       labels: [
         `${setting.category}曲`,
-        "その他の曲"
+        "その他の全員曲",
+        "ソロ・ユニット曲"
       ],
 
       datasets: [{
+
         data: [
           stats.seasonSongs,
-          stats.otherSongs
+          stats.otherGroupSongs,
+          stats.soloUnitSongs
         ],
 
         backgroundColor: [
           setting.color,
-          "#dce8ef"
+          "#dce8ef",
+          "#bcbcbc"
         ],
 
-        borderColor: "#ffffff",
-        borderWidth: 2
+        borderWidth: 0
+
       }]
+
     },
 
     options: {
+
       responsive: true,
       maintainAspectRatio: false,
 
       plugins: {
+
         legend: {
-          position: "bottom"
+          position: "bottom",
+
+          labels: {
+            padding: 20,
+            font: {
+              size: 13
+            }
+          }
+        },
+
+        datalabels: {
+
+          color: "#333333",
+
+          font: {
+            size: 22
+          },
+
+          formatter: (value) => {
+
+            const rate =
+              value / stats.totalSongs * 100;
+
+            return rate >= 3
+              ? `${rate.toFixed(1)}%`
+              : "";
+
+          }
+
         },
 
         tooltip: {
+
           callbacks: {
+
             label: context => {
 
               const value = context.raw;
@@ -518,10 +580,15 @@ function renderSeasonChart(stats) {
                 value / stats.totalSongs * 100;
 
               return `${context.label}：${value}回（${rate.toFixed(1)}%）`;
+
             }
+
           }
+
         }
+
       }
+
     }
 
   });
