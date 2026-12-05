@@ -35,8 +35,6 @@ window.songCategories = {
   ========================= */
 
   "夏": [
-    "Starry Cruise",
-    "Sailor's High"
   ],
 
 
@@ -65,13 +63,5 @@ window.songCategories = {
 "PIRATES A GO GO"
   ],
 
-
-  /* =========================
-     冬曲
-  ========================= */
-
-  "冬": [
-    "好き！雪！本気マジック"
-  ]
 
 };
