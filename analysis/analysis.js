@@ -116,13 +116,14 @@ function getTourType(liveTitle) {
     .normalize("NFKC")
     .toLowerCase();
 
-  if (
-   title.includes("happy halloweeeen") ||
-title.includes("halloween") ||
-title.includes("ハロウィン浦島坂田幽霊船") ||
-  ) {
-    return "halloween";
-  }
+ if (
+  title.includes("happy halloweeeen") ||
+  title.includes("halloween") ||
+  title.includes("浦島坂田幽霊船") ||
+  title.includes("ハロパ")
+) {
+  return "halloween";
+}
 
   if (
     title.includes("spring") ||
