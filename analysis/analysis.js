@@ -117,9 +117,9 @@ function getTourType(liveTitle) {
     .toLowerCase();
 
   if (
-    title.includes("Happy Halloweeeen") ||
-    title.includes("浦島坂田幽霊船") ||
-    title.includes("ハロパ")
+   title.includes("happy halloweeeen") ||
+title.includes("halloween") ||
+title.includes("ハロウィン") ||
   ) {
     return "halloween";
   }
@@ -263,14 +263,20 @@ function getPerformances(tours) {
 
     live.performances.forEach(performance => {
 
+      // 円グラフ用：全アーティスト
       const songs = extractSongs(performance.songs);
+
+      // ランキング用：浦島坂田船のみ
+      const rankingSongs =
+        extractSongs(performance.songs, true);
 
       performances.push({
         year: live.year,
         liveTitle: live.liveTitle,
         date: performance.date,
         place: performance.place,
-        songs: songs
+        songs: songs,
+        rankingSongs: rankingSongs
       });
 
     });
@@ -279,8 +285,6 @@ function getPerformances(tours) {
 
   return performances;
 }
-
-
 /* =========================
    季節曲の判定
 ========================= */
@@ -329,9 +333,9 @@ function calculateStatistics(performances) {
 
     });
 
-    // 同じ公演内での重複を除外
-    const uniqueSongs = new Set(performance.songs);
-
+   // 浦島坂田船のみ・同じ公演内での重複を除外
+const uniqueSongs = new Set(performance.rankingSongs);
+     
     uniqueSongs.forEach(song => {
 
       songCounts.set(
