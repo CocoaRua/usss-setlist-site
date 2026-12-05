@@ -119,7 +119,7 @@ function getTourType(liveTitle) {
   if (
    title.includes("happy halloweeeen") ||
 title.includes("halloween") ||
-title.includes("ハロウィン") ||
+title.includes("ハロウィン浦島坂田幽霊船") ||
   ) {
     return "halloween";
   }
