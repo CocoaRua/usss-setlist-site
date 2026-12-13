@@ -407,7 +407,7 @@ function renderAnalysis() {
   renderSeasonChart(stats);
   renderSongRanking(stats);
   renderYearChart();
-  renderTargetLives(performances);
+   renderTargetLives(performances);
 }
 
 
