@@ -1123,12 +1123,36 @@ addLiveTour(
 );
 
 
-
-
 addLiveTour(
   "センラ",
   "2018",
-  "SENRA LIVE TOUR  S STILO!!!：RE", [
+  "SENRA LIVE TOUR S STILO!!! :RE",
+  [
+{
+  date: "11月11日",
+  place: "愛知・Zepp Nagoya",
+  songs: [
+
+  ]
+},
+{
+  date: "11月17日",
+  place: "大阪・Zepp Namba",
+  songs: [
+
+  ]
+},
+{
+  date: "11月23日",
+  place: "宮城・SENDAI GIGS",
+  songs: [
+
+  ]
+},
+{
+  date: "11月25日",
+  place: "東京・チームスマイル・豊洲PIT",
+  songs: [
 ["フリィダムロリィタ", "", "フリィダムロリィタ"],
 ["キャットアイメイク", "", "キャットアイメイク"],
 ["悪役にキスシーンを", "", "アクヤクニキスシーンヲ"],
@@ -1150,4 +1174,8 @@ addLiveTour(
 ["ジャガーノート", "", "ジャガーノート"],
 ["リップサービス・メンソール", "", "リップサービスメンソール"],
 ["Make a pass", "", "メイクアパス"],
-]);
+  ]
+    }
+  ]
+);
+
