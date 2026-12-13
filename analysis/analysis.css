@@ -484,3 +484,15 @@ body {
   }
 
 }
+
+
+/* 全公演タブの選択時 */
+.tour-tab[data-tour="all"].active {
+  background: #4387ad;
+  color: white;
+}
+
+/* 非表示セクション */
+.analysis-section[hidden] {
+  display: none !important;
+}
