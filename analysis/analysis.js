@@ -405,7 +405,6 @@ function renderAnalysis() {
 
   renderSummary(tours, stats);
   renderSeasonChart(stats);
-  renderSeasonSongList(stats);
   renderSongRanking(stats);
   renderYearChart();
   renderTargetLives(performances);
