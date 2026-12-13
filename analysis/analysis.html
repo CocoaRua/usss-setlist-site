@@ -16,9 +16,9 @@
   <link rel="stylesheet" href="analysis.css">
 
   <!-- グラフ描画用ライブラリ -->
- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
 
 </head>
 
@@ -59,6 +59,14 @@
       <button
         type="button"
         class="tour-tab active"
+        data-tour="all"
+      >
+        全公演
+      </button>
+
+      <button
+        type="button"
+        class="tour-tab"
         data-tour="spring"
       >
         春ツアー
@@ -95,8 +103,12 @@
     </section>
 
 
-    <!-- 集計対象の公演数など -->
-    <section class="analysis-section">
+    <!-- 集計概要：季節別のみ表示 -->
+    <section
+      class="analysis-section"
+      id="summary-section"
+      hidden
+    >
 
       <h2>集計概要</h2>
 
@@ -105,11 +117,11 @@
     </section>
 
 
-    <!-- 季節曲の割合 -->
+    <!-- 楽曲の割合 -->
     <section class="analysis-section">
 
       <h2 id="season-chart-title">
-        季節曲の割合
+        楽曲の割合
       </h2>
 
       <div class="pie-chart-container">
@@ -129,8 +141,12 @@
     </section>
 
 
-    <!-- 年ごとの割合の変化 -->
-    <section class="analysis-section">
+    <!-- 年ごとの割合：季節別のみ表示 -->
+    <section
+      class="analysis-section"
+      id="year-chart-section"
+      hidden
+    >
 
       <h2>年ごとの季節曲の割合</h2>
 
